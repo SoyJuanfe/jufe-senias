@@ -1,0 +1,34 @@
+JuFe LSC Character Studio
+
+INSTALACIÓN
+1. Descomprime el ZIP manteniendo la carpeta assets junto a index.html.
+2. Abre la carpeta en Visual Studio Code.
+3. Ejecuta index.html con Live Server.
+4. Pulsa «Usar ejemplo» y luego «Consultar señas».
+5. También puedes dictar con Chrome o Edge. La interpretación automática al terminar de hablar está activada por defecto.
+
+QUÉ HACE ESTA VERSIÓN
+- El personaje de la imagen es la figura central del intérprete; no aparece un modelo 3D genérico ni un vídeo superpuesto.
+- La imagen se mantiene en escena mientras una capa SVG articula hombros, brazos, antebrazos, muñecas y dedos.
+- Tiene movimiento suave de reposo.
+- La demo HOLA / BUENOS DÍAS / GRACIAS activa secuencias de movimiento.
+- Tiene pausa, continuar, siguiente, velocidad, transcripción por voz, entrada manual, historial y exportación.
+- La voz usa Web Speech API y requiere permiso del micrófono.
+
+LÍMITE IMPORTANTE DE PRECISIÓN
+Las tres secuencias incluidas son prototipos de animación para demostrar que el personaje responde al texto. No son fotogramas ni captura de movimiento extraída de los vídeos INSOR, y no se deben presentar como señas LSC correctas. La fuente INSOR confirma que existen fichas léxicas para HOLA, BUENOS DÍAS y GRACIAS, pero la ficha no proporciona keypoints 3D listos para retargeting.
+
+Para conseguir la equivalencia exacta que pides hay que obtener los vídeos fuente con permiso, extraer keypoints temporales de manos/dedos/codos/hombros/cabeza y marcadores faciales (por ejemplo, MediaPipe Holistic + refinamiento manual), reconstruir profundidad/orientación, retargetear a este rig y validar cada clip con personas sordas señantes y especialistas LSC. La LSC no es español traducido palabra por palabra; también exige estructura lingüística y marcadores no manuales.
+
+Fuentes de referencia INSOR:
+- https://conecta.insor.gov.co/contenido-accesible/una-sena-para-ti-hola/
+- https://conecta.insor.gov.co/contenido-accesible/una-sena-para-ti-buenos-dias/
+- https://conecta.insor.gov.co/contenido-accesible/una-sena-para-ti-gracias/
+- https://conecta.insor.gov.co/contenidos-accesibles/
+
+
+NUEVA FUNCIÓN: DELETREO DEL ABECEDARIO
+- Se añadieron movimientos ilustrativos para A-Z y Ñ.
+- Si escribes una expresión que no está en la biblioteca de palabras (HOLA, BUENOS DÍAS o GRACIAS), el personaje recorre las letras de cada palabra.
+- Las letras se reproducen una por una y se pueden pausar, continuar, saltar y acelerar.
+- IMPORTANTE: son trayectorias visuales diferentes del rig, no las formas manuales exactas del alfabeto dactilológico LSC. Para presentarlo como alfabeto LSC correcto, hay que sustituir cada trayectoria por la configuración de mano correspondiente y validarla con personas sordas señantes/especialistas.
